@@ -35,6 +35,8 @@ Enjoy a sophisticated selections model with two-way data binding
 Conditional formatting powered by Vega Expressions
 [![DataGrid](./static/ipydatagrid_5.gif)](https://github.com/jupyter-widgets/ipydatagrid/blob/main/examples/ConditionalFormatting.ipynb)
 
+[Filter inventory with ipywidgets](./examples/InteractiveFiltering.ipynb) and update a summary alongside the grid.
+
 Tutorial and example notebooks can be found in the `/examples` directory.
 
 ## Installation
